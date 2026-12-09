@@ -7,6 +7,8 @@
 
 针对网络优化和 VPS 测评场景，本版本对核心逻辑进行了深度定制，将其改造为一款自动化批量线路筛选工具。旨在帮助用户从海量 IP 列表中，快速识别并筛选出经过特定优质骨干网（如 CN2 GIA, CUII, CN2 GT）的节点。
 
+<img width="1030" height="750" alt="image" src="https://github.com/user-attachments/assets/8e86873e-efce-4959-9e83-e88889b6d459" />
+
 ✨ 核心功能更新
 
 内置优质 AS 库：集成了对以下三大热门优化线路的自动识别逻辑：
